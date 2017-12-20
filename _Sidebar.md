@@ -17,7 +17,7 @@
 * [MidiEventArgs](https://github.com/DKingCN/ControllerGamer/wiki/MidiEventArgs)
 
 
-## API Reference(https://github.com/DKingCN/ControllerGamer/wiki/API%20Reference)
+## [API Reference](https://github.com/DKingCN/ControllerGamer/wiki/API%20Reference)
 * [Keyboard](https://github.com/DKingCN/ControllerGamer/wiki/Keyboard)
 * [Mouse](https://github.com/DKingCN/ControllerGamer/wiki/Mouse)
 * [MIDIs](https://github.com/DKingCN/ControllerGamer/wiki/MIDIs)
@@ -25,5 +25,5 @@
     * [Launchpad](https://github.com/DKingCN/ControllerGamer/wiki/Launchpad)
 * [DeviceUtils](https://github.com/DKingCN/ControllerGamer/wiki/DeviceUtils)
 
-## FAQ(https://github.com/DKingCN/ControllerGamer/wiki/FAQ)
+## [FAQ](https://github.com/DKingCN/ControllerGamer/wiki/FAQ)
 * [Advise from Developer](https://github.com/DKingCN/ControllerGamer/wiki/Advise)
