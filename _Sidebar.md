@@ -1,8 +1,8 @@
 ## [Getting Started](https://github.com/DKingCN/ControllerGamer/wiki/Home)
 
 * [Concept](https://github.com/DKingCN/ControllerGamer/wiki/Concept)
-    * [Input Source](https://github.com/DKingCN/ControllerGamer/wiki/Input%20Source)
-    * [Simulated Input](https://github.com/DKingCN/ControllerGamer/wiki/Simulated%20Input)
+    * [Input Source](https://github.com/DKingCN/ControllerGamer/wiki/Input Source)
+    * [Simulated Input](https://github.com/DKingCN/ControllerGamer/wiki/Simulated Input)
     * [NetListener](https://github.com/DKingCN/ControllerGamer/wiki/NetListener)
     * [Profile](https://github.com/DKingCN/ControllerGamer/wiki/NetListener)
 * [Routine](https://github.com/DKingCN/ControllerGamer/wiki/Routine)
@@ -17,7 +17,7 @@
 * [MidiEventArgs](https://github.com/DKingCN/ControllerGamer/wiki/MidiEventArgs)
 
 
-## API Reference
+## API Reference(https://github.com/DKingCN/ControllerGamer/wiki/API Reference)
 * [Keyboard](https://github.com/DKingCN/ControllerGamer/wiki/Keyboard)
 * [Mouse](https://github.com/DKingCN/ControllerGamer/wiki/Mouse)
 * [MIDIs](https://github.com/DKingCN/ControllerGamer/wiki/MIDIs)
@@ -25,5 +25,5 @@
     * [Launchpad](https://github.com/DKingCN/ControllerGamer/wiki/Launchpad)
 * [DeviceUtils](https://github.com/DKingCN/ControllerGamer/wiki/DeviceUtils)
 
-## FAQ
+## FAQ(https://github.com/DKingCN/ControllerGamer/wiki/FAQ)
 * [Advise from Developer](https://github.com/DKingCN/ControllerGamer/wiki/Advise)
