@@ -23,7 +23,7 @@
 * [MIDIs](https://github.com/DKingCN/ControllerGamer/wiki/MIDIs)
 * [MIDI](https://github.com/DKingCN/ControllerGamer/wiki/MIDI)
     * [Launchpad](https://github.com/DKingCN/ControllerGamer/wiki/Launchpad)
-* [DeviceUtils](https://github.com/DKingCN/ControllerGamer/wiki/DeviceUtils)
+* [Screen](https://github.com/DKingCN/ControllerGamer/wiki/Screen)
 
 ## [FAQ](https://github.com/DKingCN/ControllerGamer/wiki/FAQ)
 * [Advise from Developer](https://github.com/DKingCN/ControllerGamer/wiki/Advise)
